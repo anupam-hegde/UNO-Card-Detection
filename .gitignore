@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Runtime outputs
+result_image.jpg
+runs/
+
+# Large raw datasets & unused base weights (link Roboflow dataset in README)
+UNO-DATASET--2/
+UNO Dataset/
+New Dataset/
+UNO-DATASET--3/train/
+UNO-DATASET--3/valid/
+UNO-DATASET--3/test/
+img/live-demo.gif
+/yolov8n.pt
+/yolov8s.pt
+/best.pt
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
