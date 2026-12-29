@@ -11,6 +11,7 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.110%2B-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.x-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![CI](https://github.com/anupam-hegde/UNO-Card-Detection/actions/workflows/ci.yml/badge.svg)
 ![License](https://img.shields.io/badge/License-MIT-F7DF1E?style=for-the-badge)
 
 </div>

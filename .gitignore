@@ -18,13 +18,16 @@ env/
 result_image.jpg
 runs/
 
-# Large raw datasets & unused base weights (link Roboflow dataset in README)
+# Large raw datasets, extra training artifacts & unused base weights
 UNO-DATASET--2/
 UNO Dataset/
 New Dataset/
 UNO-DATASET--3/train/
 UNO-DATASET--3/valid/
 UNO-DATASET--3/test/
+UNO_Card_Detection_YOLOv8/train23/
+UNO_Card_Detection_YOLOv8/train24/
+UNO_Card_Detection_YOLOv8/train2/weights/last.pt
 img/live-demo.gif
 /yolov8n.pt
 /yolov8s.pt
